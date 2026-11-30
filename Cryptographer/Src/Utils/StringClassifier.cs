@@ -80,6 +80,8 @@ namespace Cryptographer.Utils
             bool hasHttps = input.Contains("://"); // evil https hack
             
             string[] split = input.Split("./".ToCharArray());
+            if (split.Length <= 1) return false;
+
             int splitLength = split.Length;
 
             // prefixes
@@ -94,7 +96,7 @@ namespace Cryptographer.Utils
                 score += 2;
 
             // topdomains (.com)
-            if ((splitLength >= 2 && topdomains.Contains(split[splitStart + 1])) || (splitLength >= 3 && topdomains.Contains(split[splitStart + 2])))
+            if (topdomains.Contains(split[splitStart + 1]) || (splitLength >= 3 && topdomains.Contains(split[splitStart + 2])))
                 score += 4;
 
             // extensions (.html)
