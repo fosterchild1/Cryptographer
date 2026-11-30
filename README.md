@@ -8,17 +8,18 @@ A program that deciphers encoded strings, even if they have multiple layers of e
 <summary><b>Supported Ciphers</b></summary>
 
 | Supported ciphers | Supported ciphers | Supported ciphers |
-| ---  | --- | --- |
-| ASCII | Base85 | Octal |
-| ASCII Shift | Baudot | Playfair** |
-| Atbash | Binary | Polybius* |
-| A1Z26 | Beaufort** | Reverse |
-| Baconian | Brainfuck | ROT-47 |
-| Base32 | Caesar | Scytale |
-| Base45 | DNA | Tap Code* |
-| Base58 | Hexadecimal | Trilateral |
-| Base62 | Keyboard Substitution | uuencoding |
-| Base64 | Morse | Vigenère** |
+| --- | --- | --- |
+| ASCII | Baudot | Polybius* |
+| ASCII Shift | Binary | Reverse |
+| Atbash | Beaufort** | ROT-47 |
+| A1Z26 | Brainfuck | Scytale |
+| Baconian | Caesar | Tap Code* |
+| Base32 | DNA | Trilateral |
+| Base45 | Hexadecimal | uuencoding |
+| Base58 | Keyboard Substitution | Vigenère** |
+| Base62 | Morse | XOR |
+| Base64 | Octal | |
+| Base85 | Playfair** | |
 
 <b>A star</b> means that they work best using the <b>usekey</b> config, tho they do have default fallbacks.<br/>
 <b>Two stars</b> means that they only work when using the <b>usekey</b> config.
