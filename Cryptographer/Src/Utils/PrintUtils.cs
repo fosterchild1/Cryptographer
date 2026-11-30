@@ -4,7 +4,7 @@ using Cryptographer.Utils;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 
-class PrintUtils
+internal static class PrintUtils
 {
     // CLI UTILS
     private const string C_RED = "\x1b[91m";

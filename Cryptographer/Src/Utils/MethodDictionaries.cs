@@ -1,6 +1,6 @@
 ﻿namespace Cryptographer.Utils
 {
-    internal class MethodDictionaries
+    internal static class MethodDictionaries
     {
         // Morse Code
         public static readonly Dictionary<string, string> Morse = new()

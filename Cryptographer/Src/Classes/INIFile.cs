@@ -5,7 +5,7 @@ using System.Text;
 // CREDITS: https://stackoverflow.com/a/14906422
 namespace Cryptographer
 {
-    class IniFile   // revision 11
+	internal class IniFile   // revision 11
     {
         string Path;
         string EXE = Assembly.GetExecutingAssembly().GetName().Name!;

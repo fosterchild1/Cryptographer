@@ -1,7 +1,7 @@
 ﻿using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
 
-public static class Ngrams
+internal static class Ngrams
 {
     private static readonly JsonSerializerOptions options = new()
     {

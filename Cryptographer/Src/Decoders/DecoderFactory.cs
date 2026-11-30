@@ -3,7 +3,7 @@ using Cryptographer.Decoders;
 
 namespace Cryptographer
 {
-    static class DecoderFactory
+    internal static class DecoderFactory
     {
         private static readonly List<IDecoder> decoderList = new()
         {

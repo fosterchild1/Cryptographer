@@ -4,7 +4,7 @@
  */
 namespace Cryptographer.Utils
 {
-    internal class Config
+    internal static class Config
     {
         /// <summary> Self-explanatory </summary>
         public static string version = "v3.0.3";

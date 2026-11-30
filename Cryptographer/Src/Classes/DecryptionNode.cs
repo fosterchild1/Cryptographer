@@ -1,4 +1,4 @@
-public class DecryptionNode(string Text = "", byte Depth = 0, string Method = "", StringInfo info = default!, DecryptionNode? Parent = null)
+internal class DecryptionNode(string Text = "", byte Depth = 0, string Method = "", StringInfo info = default!, DecryptionNode? Parent = null)
 {
     public readonly DecryptionNode? Parent = Parent;
     public readonly StringInfo info = info;

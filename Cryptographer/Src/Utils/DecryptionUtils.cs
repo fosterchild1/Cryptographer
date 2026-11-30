@@ -1,6 +1,6 @@
 ﻿namespace Cryptographer.Utils
 {
-    internal class DecryptionUtils
+    internal static class DecryptionUtils
     {
         public static readonly List<string> EmptyResult = new();
 

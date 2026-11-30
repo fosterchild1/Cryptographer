@@ -8,7 +8,7 @@
 
 namespace Cryptographer.Utils
 {
-    internal class StringClassifier
+    internal static class StringClassifier
     {
         // link stuff
         private static readonly List<string> prefixes = new() { "HTTPS:", "HTTP:" };
@@ -20,7 +20,7 @@ namespace Cryptographer.Utils
         private static readonly HashSet<string> CTFprefixes = new() { "FLAG", "CTF", "HTTB", "THM", "CTFLEARN", "PICOCTF", "DCTF" };
         private static readonly char[] CTFSymbols = { ':', '^', '-', '{' };
 
-        // SEARCHER STUFF (makes more sense to be here tbh)
+        // SEARCHER STUFF
         public static bool IsValid(string output, string last)
         {
             // hasnt changed
