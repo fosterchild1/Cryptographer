@@ -51,8 +51,8 @@ namespace Cryptographer.Decoders
             return 1; // prime
         }
 
-        public string Name { get { return "Scytale"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return true; } }
+        public string Name => "Scytale";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => true;
     }
 }

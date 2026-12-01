@@ -52,8 +52,8 @@ namespace Cryptographer.Decoders
             return DecryptionUtils.IsContainedString(cleaned, Base64Characters) ? 0 : 1;
         }
 
-        public string Name { get { return "Base64"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Base64";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

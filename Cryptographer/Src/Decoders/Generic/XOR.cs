@@ -35,8 +35,8 @@ namespace Cryptographer.Decoders
 			return Math.Pow(0.7, currentCount);
 		}
 
-		public string Name { get { return "XOR"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return true; } }
+		public string Name => "XOR";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => true;
 	}
 }

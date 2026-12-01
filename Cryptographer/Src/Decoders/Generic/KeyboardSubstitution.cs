@@ -55,8 +55,8 @@ namespace Cryptographer.Decoders
             return 0.65;
         }
 
-        public string Name { get { return "Keyboard Substitution"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return true; } }
+        public string Name => "Keyboard Substitution";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => true;
     }
 }

@@ -73,8 +73,8 @@ namespace Cryptographer.Decoders
             }
         }
 
-        public string Name { get { return "Base58"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Base58";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

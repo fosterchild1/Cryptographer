@@ -53,8 +53,8 @@ namespace Cryptographer.Decoders
             return Math.Pow(0.9, currentCount);
         }
 
-        public string Name { get { return "uuencoding"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "uuencoding";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

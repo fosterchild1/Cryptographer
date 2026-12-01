@@ -40,8 +40,8 @@ namespace Cryptographer.Decoders
             return 0.4; // 0.4 relative to baconian, morse, binary etc
         }
 
-        public string Name { get { return "Baudot"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Baudot";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

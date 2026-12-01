@@ -36,8 +36,8 @@ namespace Cryptographer.Decoders
             return 0;
         }
 
-        public string Name { get { return "Morse"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Morse";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

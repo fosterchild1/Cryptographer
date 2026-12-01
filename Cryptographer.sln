@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36221.1
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12328.437 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cryptographer", "Cryptographer\Cryptographer.csproj", "{91AA7953-2060-4D09-9AFD-0DCD62578A3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cryptographer.Tests", "Tests\Cryptographer.Tests.csproj", "{0D7115D6-1CDB-4614-8CD8-BAF167E27802}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{91AA7953-2060-4D09-9AFD-0DCD62578A3A}.Debug|Any CPU.Build.0 = Release|Any CPU
 		{91AA7953-2060-4D09-9AFD-0DCD62578A3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{91AA7953-2060-4D09-9AFD-0DCD62578A3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D7115D6-1CDB-4614-8CD8-BAF167E27802}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D7115D6-1CDB-4614-8CD8-BAF167E27802}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D7115D6-1CDB-4614-8CD8-BAF167E27802}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D7115D6-1CDB-4614-8CD8-BAF167E27802}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

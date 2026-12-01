@@ -43,8 +43,8 @@ namespace Cryptographer.Decoders
             return info.IsExclusive(allowedChars) ? 0 : 1;
         }
 
-        public string Name { get { return "Hexadecimal"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Hexadecimal";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

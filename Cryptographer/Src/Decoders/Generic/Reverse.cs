@@ -18,8 +18,8 @@ namespace Cryptographer.Decoders
             return 0.5;
         }
 
-        public string Name { get { return "Reverse"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return true; } }
+        public string Name => "Reverse";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => true;
     }
 }

@@ -54,8 +54,8 @@ namespace Cryptographer.Decoders
             return info.uniqueCharacters > 3 ? 1 : 0;
         }
 
-        public string Name { get { return "Binary"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Binary";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

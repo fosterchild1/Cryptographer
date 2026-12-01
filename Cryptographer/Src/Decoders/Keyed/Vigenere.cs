@@ -45,8 +45,8 @@ namespace Cryptographer.Decoders
             return 0.3;
         }
 
-        public string Name { get { return "Vigenère"; } }
-        public KeyLevel RequiredKey { get { return KeyLevel.Keyed; } }
-        public bool IsFallback { get { return true; } }
+        public string Name => "Vigenère";
+        public KeyLevel RequiredKey => KeyLevel.Keyed;
+        public bool IsFallback => true;
     }
 }

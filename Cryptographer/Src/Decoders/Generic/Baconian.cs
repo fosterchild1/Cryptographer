@@ -57,8 +57,8 @@ namespace Cryptographer.Decoders
             return 0.1; // met less than binary/morse
         }
 
-        public string Name { get { return "Baconian"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Baconian";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+        public bool IsFallback => false;
     }
 }

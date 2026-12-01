@@ -38,8 +38,8 @@ namespace Cryptographer.Decoders
             return info.uniqueCharacters == 2 ? 0 : 1;
         }
 
-        public string Name { get { return "Tap Code"; } }
-        public KeyLevel RequiredKey { get { return KeyLevel.KeyedWithDefault; } }
-        public bool IsFallback { get { return false; } }
+        public string Name => "Tap Code";
+        public KeyLevel RequiredKey => KeyLevel.KeyedWithDefault;
+        public bool IsFallback => false;
     }
 }

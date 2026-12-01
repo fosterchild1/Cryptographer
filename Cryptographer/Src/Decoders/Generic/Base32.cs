@@ -53,8 +53,8 @@ namespace Cryptographer.Decoders
             return DecryptionUtils.IsContainedString(cleaned, Base32Characters) ? 0 : 1;
         }
 
-        public string Name { get { return "Base32"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Base32";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

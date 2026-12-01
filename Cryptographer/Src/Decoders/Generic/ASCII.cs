@@ -34,8 +34,8 @@ namespace Cryptographer.Decoders
             return 0.1;
         }
 
-        public string Name { get { return "ASCII"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "ASCII";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

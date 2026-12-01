@@ -32,8 +32,8 @@ namespace Cryptographer.Decoders
             return 0.3;
         }
 
-        public string Name { get { return "Octal"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Octal";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

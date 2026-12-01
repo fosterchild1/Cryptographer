@@ -34,8 +34,8 @@ namespace Cryptographer.Decoders
             return Math.Pow(0.9, currentCount);
         }
 
-        public string Name { get { return "ROT-47"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "ROT-47";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

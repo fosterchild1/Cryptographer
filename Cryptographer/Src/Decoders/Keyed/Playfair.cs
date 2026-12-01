@@ -61,8 +61,8 @@ namespace Cryptographer.Decoders
             return 0.2;
         }
 
-        public string Name { get { return "Playfair"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.Keyed; } }
-        public bool IsFallback { get { return true; } }
+        public string Name => "Playfair";
+		public KeyLevel RequiredKey => KeyLevel.Keyed;
+        public bool IsFallback => true;
     }
 }

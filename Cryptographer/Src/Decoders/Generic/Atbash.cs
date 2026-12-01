@@ -40,8 +40,8 @@ namespace Cryptographer.Decoders
             return (info.uniqueCharacters <= 2 ? 1 : 0.6);
         }
 
-        public string Name { get { return "Atbash"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return true; } }
+        public string Name => "Atbash";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => true;
     }
 }

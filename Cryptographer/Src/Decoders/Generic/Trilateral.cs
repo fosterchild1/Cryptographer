@@ -57,8 +57,8 @@ namespace Cryptographer.Decoders
             return 0.05;
         }
 
-        public string Name { get { return "Trilateral"; } }
-		public KeyLevel RequiredKey { get { return KeyLevel.NotKeyed; } }
-		public bool IsFallback { get { return false; } }
+        public string Name => "Trilateral";
+		public KeyLevel RequiredKey => KeyLevel.NotKeyed;
+		public bool IsFallback => false;
     }
 }

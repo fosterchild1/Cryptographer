@@ -46,8 +46,8 @@ namespace Cryptographer.Decoders
             return withoutNum == string.Empty ? 0.15 : 1; // unlike others, this one doesnt have a seperator. so 0.15
         }
 
-        public string Name { get { return "Polybius"; } }
-        public KeyLevel RequiredKey { get { return KeyLevel.KeyedWithDefault; } }
-        public bool IsFallback { get { return false; } }
+        public string Name => "Polybius";
+        public KeyLevel RequiredKey => KeyLevel.KeyedWithDefault;
+        public bool IsFallback => false;
     }
 }
